@@ -1,8 +1,5 @@
-# Numerical operations for arrays and math
 import numpy as np
-# Plotting library for visualizing clusters
 import matplotlib.pyplot as plt
-# Synthetic dataset generator for sample clustering data
 from sklearn.datasets import make_blobs
 
 # K-Means clustering implemented from scratch
